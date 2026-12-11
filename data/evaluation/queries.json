@@ -1,0 +1,58 @@
+[
+  {
+    "query": "What is artificial intelligence?",
+    "relevant_chunk_ids": ["chunk_1_sample.docx"]
+  },
+  {
+    "query": "What is the relationship between AI, machine learning, and deep learning?",
+    "relevant_chunk_ids": ["chunk_1_sample.docx", "chunk_2_sample.docx"]
+  },
+  {
+    "query": "What information must each approved company document contain?",
+    "relevant_chunk_ids": ["chunk_3_sample.docx"]
+  },
+  {
+    "query": "What should an owner do when a company document is revised?",
+    "relevant_chunk_ids": ["chunk_4_sample.docx"]
+  },
+  {
+    "query": "What is a vector embedding?",
+    "relevant_chunk_ids": ["chunk_9_sample.docx"]
+  },
+  {
+    "query": "Why does a RAG application split documents into chunks?",
+    "relevant_chunk_ids": ["chunk_10_sample.docx"]
+  },
+  {
+    "query": "Why should answers include citations?",
+    "relevant_chunk_ids": ["chunk_11_sample.docx"]
+  },
+  {
+    "query": "What is the initial response target for a high-priority support request?",
+    "relevant_chunk_ids": ["chunk_7_sample.docx"]
+  },
+  {
+    "query": "What is the initial response target for a normal-priority support request?",
+    "relevant_chunk_ids": ["chunk_8_sample.docx"]
+  },
+  {
+    "query": "What is the initial response target for a critical support request?",
+    "relevant_chunk_ids": ["chunk_6_sample.docx"]
+  },
+  {
+    "query": "Which priority level applies when a production service is unavailable for all users?",
+    "relevant_chunk_ids": ["chunk_6_sample.docx"]
+  },
+  {
+    "query": "Where should employees store approved company documents and what is the policy on sensitive customer data?",
+    "relevant_chunk_ids": ["chunk_3_sample.docx"]
+  },
+  {
+    "query": "What is deep learning?",
+    "relevant_chunk_ids": ["chunk_2_sample.docx"]
+  },
+  {
+    "query": "What details should a useful citation identify?",
+    "relevant_chunk_ids": ["chunk_11_sample.docx"]
+  }
+]

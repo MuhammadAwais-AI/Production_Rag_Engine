@@ -1,0 +1,222 @@
+[
+    {
+        "chunk_id": "1252886acb19984d",
+        "text": "AI Knowledge Base: Internal Company Guide",
+        "metadata": {
+            "block_index": "1",
+            "block_type": "paragraph",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "3f8f34b7b0187837",
+        "text": "Sample document for testing a production Retrieval-Augmented Generation (RAG) ingestion pipeline.",
+        "metadata": {
+            "source": "sample.docx",
+            "block_index": "2",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "37b63389ae635eb9",
+        "text": "1. Introduction to Artificial Intelligence",
+        "metadata": {
+            "source": "sample.docx",
+            "block_index": "3",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "52101b8cd6f6d6f8",
+        "text": "Artificial Intelligence (AI) is the field of building computer systems that perform tasks which typically require human intelligence. Examples include understanding language, recognizing images, making predictions, and supporting decisions.",
+        "metadata": {
+            "block_index": "4",
+            "source": "sample.docx",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "9eec05bb63c60bfb",
+        "text": "Machine Learning (ML) is a subfield of AI. Instead of relying only on hand-written rules, machine-learning systems learn patterns from data. Deep Learning is a part of ML that uses neural networks with multiple layers.",
+        "metadata": {
+            "block_index": "5",
+            "source": "sample.docx",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "22673b1836286f93",
+        "text": "2. Company Document Management Policy",
+        "metadata": {
+            "source": "sample.docx",
+            "block_type": "paragraph",
+            "block_index": "6"
+        }
+    },
+    {
+        "chunk_id": "ae16e3fd88747a53",
+        "text": "Employees should store approved company documents in the shared knowledge repository. Each document must have a clear title, an owner, a last-updated date, and a version number. Sensitive customer information must not be uploaded unless the repository is approved for that data.",
+        "metadata": {
+            "block_type": "paragraph",
+            "block_index": "7",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "106ee8a7a9c9f0f5",
+        "text": "When a document is revised, the owner should update its version number and remove or archive outdated copies. Teams should avoid keeping several files with the same title but different content.",
+        "metadata": {
+            "block_index": "8",
+            "block_type": "paragraph",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "cb703192d8f780b4",
+        "text": "3. Support Team Service Targets",
+        "metadata": {
+            "block_type": "paragraph",
+            "source": "sample.docx",
+            "block_index": "9"
+        }
+    },
+    {
+        "chunk_id": "d5337b7914d6a937",
+        "text": "The support team uses service targets to prioritize incoming requests. The targets below are illustrative examples for this sample document, not a real service-level agreement.",
+        "metadata": {
+            "block_type": "paragraph",
+            "block_index": "10",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "44ccdb0c86ed1714",
+        "text": "4. Example Frequently Asked Questions",
+        "metadata": {
+            "block_index": "11",
+            "source": "sample.docx",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "88e54fcd462ba3bc",
+        "text": "Q: What is a vector embedding?",
+        "metadata": {
+            "block_index": "12",
+            "source": "sample.docx",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "c3c3d791babd6c73",
+        "text": "A vector embedding is a numerical representation of content, such as a sentence or paragraph. An embedding model maps semantically related content to vectors that are close to one another in a vector space.",
+        "metadata": {
+            "block_index": "13",
+            "block_type": "paragraph",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "bd07ddc83546950d",
+        "text": "Q: Why does a RAG application use document chunks?",
+        "metadata": {
+            "block_type": "paragraph",
+            "source": "sample.docx",
+            "block_index": "14"
+        }
+    },
+    {
+        "chunk_id": "a90466301a2488bb",
+        "text": "A RAG application splits long documents into smaller passages called chunks. The application retrieves relevant chunks for a question instead of sending an entire collection of documents to the language model. Chunking can improve retrieval precision and help control context length.",
+        "metadata": {
+            "block_index": "15",
+            "source": "sample.docx",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "66d6e3cfa330a9d6",
+        "text": "Q: Why should answers include citations?",
+        "metadata": {
+            "block_type": "paragraph",
+            "block_index": "16",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "40305f8cc4dc4273",
+        "text": "Citations help readers verify where an answer came from. A useful citation should identify the source document and, when available, the page or section containing the supporting information.",
+        "metadata": {
+            "source": "sample.docx",
+            "block_index": "17",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "9ff4fd21935ff42a",
+        "text": "5. RAG Ingestion Test Notes",
+        "metadata": {
+            "source": "sample.docx",
+            "block_type": "paragraph",
+            "block_index": "18"
+        }
+    },
+    {
+        "chunk_id": "f440c48d17bf46e2",
+        "text": "This file is intentionally structured with headings, paragraphs, and a table. Use it to check whether the document loader extracts paragraph text and table rows. The current simple DOCX loader may return paragraphs first and table rows afterward; it does not necessarily preserve their exact interleaved order.",
+        "metadata": {
+            "block_type": "paragraph",
+            "block_index": "19",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "0740c3fe8b3e128d",
+        "text": "End of sample document.",
+        "metadata": {
+            "block_index": "20",
+            "source": "sample.docx",
+            "block_type": "paragraph"
+        }
+    },
+    {
+        "chunk_id": "a1f0f08248e4feb2",
+        "text": "Request priority | Initial response target | Example",
+        "metadata": {
+            "block_type": "table",
+            "source": "sample.docx",
+            "table_index": "1",
+            "row_index": "1"
+        }
+    },
+    {
+        "chunk_id": "532a351a21a61b14",
+        "text": "Critical | Within 1 hour | A production service is unavailable for all users.",
+        "metadata": {
+            "row_index": "2",
+            "table_index": "1",
+            "block_type": "table",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "9fbf454b8c2cb003",
+        "text": "High | Within 4 business hours | A key feature is unavailable to a group of users.",
+        "metadata": {
+            "block_type": "table",
+            "row_index": "3",
+            "table_index": "1",
+            "source": "sample.docx"
+        }
+    },
+    {
+        "chunk_id": "462bb3a0818ce775",
+        "text": "Normal | Within 1 business day | A user has a question about how to use a feature.",
+        "metadata": {
+            "row_index": "4",
+            "table_index": "1",
+            "block_type": "table",
+            "source": "sample.docx"
+        }
+    }
+]

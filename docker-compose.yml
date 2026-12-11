@@ -1,0 +1,19 @@
+services:
+  rag-api:
+    build: .
+    container_name: production-rag-engine
+    ports:
+      - "${PORT:-8000}:8000"
+    env_file:
+      - .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8000
+    volumes:
+      - rag_chroma_data:/app/data/chroma
+      - rag_uploads_data:/app/data/raw/uploads
+    restart: unless-stopped
+
+volumes:
+  rag_chroma_data:
+  rag_uploads_data:

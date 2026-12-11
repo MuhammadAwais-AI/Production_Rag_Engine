@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local vector database, backups, and uploaded user files
+data/chroma/
+data/backups/
+data/raw/uploads/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,362 @@
+[
+    {
+        "chunk_id": "chunk_0_sample.docx",
+        "source": "sample.docx",
+        "text": "AI Knowledge Base: Internal Company Guide"
+    },
+    {
+        "chunk_id": "chunk_1_sample.docx",
+        "source": "sample.docx",
+        "text": "Sample document for testing a production Retrieval-Augmented Generation (RAG) ingestion pipeline."
+    },
+    {
+        "chunk_id": "chunk_2_sample.docx",
+        "source": "sample.docx",
+        "text": "1. Introduction to Artificial Intelligence"
+    },
+    {
+        "chunk_id": "chunk_3_sample.docx",
+        "source": "sample.docx",
+        "text": "Artificial Intelligence (AI) is the field of building computer systems that perform tasks which typically require human intelligence. Examples include understanding language, recognizing images, making predictions, and supporting decisions."
+    },
+    {
+        "chunk_id": "chunk_4_sample.docx",
+        "source": "sample.docx",
+        "text": "Machine Learning (ML) is a subfield of AI. Instead of relying only on hand-written rules, machine-learning systems learn patterns from data. Deep Learning is a part of ML that uses neural networks with multiple layers."
+    },
+    {
+        "chunk_id": "chunk_5_sample.docx",
+        "source": "sample.docx",
+        "text": "2. Company Document Management Policy"
+    },
+    {
+        "chunk_id": "chunk_6_sample.docx",
+        "source": "sample.docx",
+        "text": "Employees should store approved company documents in the shared knowledge repository. Each document must have a clear title, an owner, a last-updated date, and a version number. Sensitive customer information must not be uploaded unless the repository is approved for that data."
+    },
+    {
+        "chunk_id": "chunk_7_sample.docx",
+        "source": "sample.docx",
+        "text": "When a document is revised, the owner should update its version number and remove or archive outdated copies. Teams should avoid keeping several files with the same title but different content."
+    },
+    {
+        "chunk_id": "chunk_8_sample.docx",
+        "source": "sample.docx",
+        "text": "3. Support Team Service Targets"
+    },
+    {
+        "chunk_id": "chunk_9_sample.docx",
+        "source": "sample.docx",
+        "text": "The support team uses service targets to prioritize incoming requests. The targets below are illustrative examples for this sample document, not a real service-level agreement."
+    },
+    {
+        "chunk_id": "chunk_10_sample.docx",
+        "source": "sample.docx",
+        "text": "4. Example Frequently Asked Questions"
+    },
+    {
+        "chunk_id": "chunk_11_sample.docx",
+        "source": "sample.docx",
+        "text": "Q: What is a vector embedding?"
+    },
+    {
+        "chunk_id": "chunk_12_sample.docx",
+        "source": "sample.docx",
+        "text": "A vector embedding is a numerical representation of content, such as a sentence or paragraph. An embedding model maps semantically related content to vectors that are close to one another in a vector space."
+    },
+    {
+        "chunk_id": "chunk_13_sample.docx",
+        "source": "sample.docx",
+        "text": "Q: Why does a RAG application use document chunks?"
+    },
+    {
+        "chunk_id": "chunk_14_sample.docx",
+        "source": "sample.docx",
+        "text": "A RAG application splits long documents into smaller passages called chunks. The application retrieves relevant chunks for a question instead of sending an entire collection of documents to the language model. Chunking can improve retrieval precision and help control context length."
+    },
+    {
+        "chunk_id": "chunk_15_sample.docx",
+        "source": "sample.docx",
+        "text": "Q: Why should answers include citations?"
+    },
+    {
+        "chunk_id": "chunk_16_sample.docx",
+        "source": "sample.docx",
+        "text": "Citations help readers verify where an answer came from. A useful citation should identify the source document and, when available, the page or section containing the supporting information."
+    },
+    {
+        "chunk_id": "chunk_17_sample.docx",
+        "source": "sample.docx",
+        "text": "5. RAG Ingestion Test Notes"
+    },
+    {
+        "chunk_id": "chunk_18_sample.docx",
+        "source": "sample.docx",
+        "text": "This file is intentionally structured with headings, paragraphs, and a table. Use it to check whether the document loader extracts paragraph text and table rows. The current simple DOCX loader may return paragraphs first and table rows afterward; it does not necessarily preserve their exact interleaved order."
+    },
+    {
+        "chunk_id": "chunk_19_sample.docx",
+        "source": "sample.docx",
+        "text": "End of sample document."
+    },
+    {
+        "chunk_id": "chunk_20_sample.docx",
+        "source": "sample.docx",
+        "text": "Request priority | Initial response target | Example"
+    },
+    {
+        "chunk_id": "chunk_21_sample.docx",
+        "source": "sample.docx",
+        "text": "Critical | Within 1 hour | A production service is unavailable for all users."
+    },
+    {
+        "chunk_id": "chunk_22_sample.docx",
+        "source": "sample.docx",
+        "text": "High | Within 4 business hours | A key feature is unavailable to a group of users."
+    },
+    {
+        "chunk_id": "chunk_23_sample.docx",
+        "source": "sample.docx",
+        "text": "Normal | Within 1 business day | A user has a question about how to use a feature."
+    },
+    {
+        "chunk_id": "chunk_0_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "AI Knowledge Base: Internal Company Guide"
+    },
+    {
+        "chunk_id": "chunk_1_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Sample document for testing a production Retrieval-Augmented Generation (RAG) ingestion pipeline."
+    },
+    {
+        "chunk_id": "chunk_2_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "1. Introduction to Artificial Intelligence"
+    },
+    {
+        "chunk_id": "chunk_3_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Artificial Intelligence (AI) is the field of building computer systems that perform tasks which typically require human intelligence. Examples include understanding language, recognizing images, making predictions, and supporting decisions."
+    },
+    {
+        "chunk_id": "chunk_4_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Machine Learning (ML) is a subfield of AI. Instead of relying only on hand-written rules, machine-learning systems learn patterns from data. Deep Learning is a part of ML that uses neural networks with multiple layers."
+    },
+    {
+        "chunk_id": "chunk_5_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "2. Company Document Management Policy"
+    },
+    {
+        "chunk_id": "chunk_6_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Employees should store approved company documents in the shared knowledge repository. Each document must have a clear title, an owner, a last-updated date, and a version number. Sensitive customer information must not be uploaded unless the repository is approved for that data."
+    },
+    {
+        "chunk_id": "chunk_7_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "When a document is revised, the owner should update its version number and remove or archive outdated copies. Teams should avoid keeping several files with the same title but different content."
+    },
+    {
+        "chunk_id": "chunk_8_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "3. Support Team Service Targets"
+    },
+    {
+        "chunk_id": "chunk_9_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "The support team uses service targets to prioritize incoming requests. The targets below are illustrative examples for this sample document, not a real service-level agreement."
+    },
+    {
+        "chunk_id": "chunk_10_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "4. Example Frequently Asked Questions"
+    },
+    {
+        "chunk_id": "chunk_11_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Q: What is a vector embedding?"
+    },
+    {
+        "chunk_id": "chunk_12_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "A vector embedding is a numerical representation of content, such as a sentence or paragraph. An embedding model maps semantically related content to vectors that are close to one another in a vector space."
+    },
+    {
+        "chunk_id": "chunk_13_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Q: Why does a RAG application use document chunks?"
+    },
+    {
+        "chunk_id": "chunk_14_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "A RAG application splits long documents into smaller passages called chunks. The application retrieves relevant chunks for a question instead of sending an entire collection of documents to the language model. Chunking can improve retrieval precision and help control context length."
+    },
+    {
+        "chunk_id": "chunk_15_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Q: Why should answers include citations?"
+    },
+    {
+        "chunk_id": "chunk_16_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Citations help readers verify where an answer came from. A useful citation should identify the source document and, when available, the page or section containing the supporting information."
+    },
+    {
+        "chunk_id": "chunk_17_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "5. RAG Ingestion Test Notes"
+    },
+    {
+        "chunk_id": "chunk_18_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "This file is intentionally structured with headings, paragraphs, and a table. Use it to check whether the document loader extracts paragraph text and table rows. The current simple DOCX loader may return paragraphs first and table rows afterward; it does not necessarily preserve their exact interleaved order."
+    },
+    {
+        "chunk_id": "chunk_19_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "End of sample document."
+    },
+    {
+        "chunk_id": "chunk_20_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Request priority | Initial response target | Example"
+    },
+    {
+        "chunk_id": "chunk_21_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Critical | Within 1 hour | A production service is unavailable for all users."
+    },
+    {
+        "chunk_id": "chunk_22_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "High | Within 4 business hours | A key feature is unavailable to a group of users."
+    },
+    {
+        "chunk_id": "chunk_23_17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "source": "17fd2fd4a10f4888ada2c78b31d8211c.docx",
+        "text": "Normal | Within 1 business day | A user has a question about how to use a feature."
+    },
+    {
+        "chunk_id": "chunk_0_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "AI Knowledge Base: Internal Company Guide"
+    },
+    {
+        "chunk_id": "chunk_1_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Sample document for testing a production Retrieval-Augmented Generation (RAG) ingestion pipeline."
+    },
+    {
+        "chunk_id": "chunk_2_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "1. Introduction to Artificial Intelligence"
+    },
+    {
+        "chunk_id": "chunk_3_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Artificial Intelligence (AI) is the field of building computer systems that perform tasks which typically require human intelligence. Examples include understanding language, recognizing images, making predictions, and supporting decisions."
+    },
+    {
+        "chunk_id": "chunk_4_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Machine Learning (ML) is a subfield of AI. Instead of relying only on hand-written rules, machine-learning systems learn patterns from data. Deep Learning is a part of ML that uses neural networks with multiple layers."
+    },
+    {
+        "chunk_id": "chunk_5_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "2. Company Document Management Policy"
+    },
+    {
+        "chunk_id": "chunk_6_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Employees should store approved company documents in the shared knowledge repository. Each document must have a clear title, an owner, a last-updated date, and a version number. Sensitive customer information must not be uploaded unless the repository is approved for that data."
+    },
+    {
+        "chunk_id": "chunk_7_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "When a document is revised, the owner should update its version number and remove or archive outdated copies. Teams should avoid keeping several files with the same title but different content."
+    },
+    {
+        "chunk_id": "chunk_8_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "3. Support Team Service Targets"
+    },
+    {
+        "chunk_id": "chunk_9_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "The support team uses service targets to prioritize incoming requests. The targets below are illustrative examples for this sample document, not a real service-level agreement."
+    },
+    {
+        "chunk_id": "chunk_10_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "4. Example Frequently Asked Questions"
+    },
+    {
+        "chunk_id": "chunk_11_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Q: What is a vector embedding?"
+    },
+    {
+        "chunk_id": "chunk_12_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "A vector embedding is a numerical representation of content, such as a sentence or paragraph. An embedding model maps semantically related content to vectors that are close to one another in a vector space."
+    },
+    {
+        "chunk_id": "chunk_13_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Q: Why does a RAG application use document chunks?"
+    },
+    {
+        "chunk_id": "chunk_14_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "A RAG application splits long documents into smaller passages called chunks. The application retrieves relevant chunks for a question instead of sending an entire collection of documents to the language model. Chunking can improve retrieval precision and help control context length."
+    },
+    {
+        "chunk_id": "chunk_15_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Q: Why should answers include citations?"
+    },
+    {
+        "chunk_id": "chunk_16_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Citations help readers verify where an answer came from. A useful citation should identify the source document and, when available, the page or section containing the supporting information."
+    },
+    {
+        "chunk_id": "chunk_17_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "5. RAG Ingestion Test Notes"
+    },
+    {
+        "chunk_id": "chunk_18_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "This file is intentionally structured with headings, paragraphs, and a table. Use it to check whether the document loader extracts paragraph text and table rows. The current simple DOCX loader may return paragraphs first and table rows afterward; it does not necessarily preserve their exact interleaved order."
+    },
+    {
+        "chunk_id": "chunk_19_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "End of sample document."
+    },
+    {
+        "chunk_id": "chunk_20_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Request priority | Initial response target | Example"
+    },
+    {
+        "chunk_id": "chunk_21_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Critical | Within 1 hour | A production service is unavailable for all users."
+    },
+    {
+        "chunk_id": "chunk_22_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "High | Within 4 business hours | A key feature is unavailable to a group of users."
+    },
+    {
+        "chunk_id": "chunk_23_5eef1a5bec2f45d1852473671e6e994e.docx",
+        "source": "5eef1a5bec2f45d1852473671e6e994e.docx",
+        "text": "Normal | Within 1 business day | A user has a question about how to use a feature."
+    }
+]
