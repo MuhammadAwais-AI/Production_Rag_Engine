@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+.streamlit/secrets.toml
 
 # Python environments & caches
 .venv/
@@ -13,8 +14,7 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Local vector database, backups, and uploaded user files
-data/chroma/
+# Local backups and uploaded user files (keep small data/chroma/ tracked for cold starts)
 data/backups/
 data/raw/uploads/
 

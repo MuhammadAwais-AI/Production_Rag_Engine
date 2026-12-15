@@ -1,15 +1,18 @@
 from functools import lru_cache
+from pathlib import Path
 from typing import List, Optional
 
-from pydantic import Field
+from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class Settings(BaseSettings):
     """Application settings loaded from environment variables and `.env`."""
 
     model_config = SettingsConfigDict(
-        env_file=".env",
+        env_file=str(REPO_ROOT / ".env"),
         env_file_encoding="utf-8",
         extra="ignore",
     )
@@ -32,6 +35,7 @@ class Settings(BaseSettings):
     embedding_model: str = "all-MiniLM-L6-v2"
     embedding_device: str = "cpu"
     embedding_batch_size: int = 32
+    use_reranker: bool = True
     reranker_model: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
     reranker_device: str = "cpu"
 
@@ -51,6 +55,14 @@ class Settings(BaseSettings):
 
     # API
     cors_origins: List[str] = Field(default_factory=lambda: ["*"])
+
+    @field_validator("chroma_persist_dir", "upload_dir", mode="after")
+    @classmethod
+    def _resolve_repo_relative_path(cls, value: str) -> str:
+        path = Path(value)
+        if not path.is_absolute():
+            return str(REPO_ROOT / path)
+        return value
 
     @property
     def max_file_size_bytes(self) -> int:

@@ -1,15 +1,12 @@
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 
 class RetrievalPipeline:
-    """Two-stage retrieval orchestrator: Hybrid RRF retrieval followed by Cross-Encoder reranking."""
+    """Two-stage retrieval orchestrator: Hybrid RRF retrieval followed by optional Cross-Encoder reranking."""
 
-    def __init__(self, hybrid_retriever: Any, reranker: Any):
+    def __init__(self, hybrid_retriever: Any, reranker: Optional[Any] = None):
         if hybrid_retriever is None:
             raise ValueError("Hybrid retriever is required")
-
-        if reranker is None:
-            raise ValueError("Reranker is required")
 
         self.hybrid_retriever = hybrid_retriever
         self.reranker = reranker
@@ -41,6 +38,9 @@ class RetrievalPipeline:
 
         if not candidates:
             return []
+
+        if self.reranker is None:
+            return candidates[:top_k]
 
         return self.reranker.rerank(
             query,

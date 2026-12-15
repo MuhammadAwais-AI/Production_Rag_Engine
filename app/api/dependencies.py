@@ -104,9 +104,13 @@ def create_rag_chain(
         allow_empty=allow_empty_db,
     )
 
-    reranker = Reranker(
-        model_name=cfg.reranker_model,
-        device=cfg.reranker_device,
+    reranker = (
+        Reranker(
+            model_name=cfg.reranker_model,
+            device=cfg.reranker_device,
+        )
+        if cfg.use_reranker
+        else None
     )
 
     retrieval_pipeline = RetrievalPipeline(

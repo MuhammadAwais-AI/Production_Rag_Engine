@@ -73,3 +73,15 @@ def test_empty_candidates():
     )
 
     assert pipeline.retrieve("machine learning") == []
+
+
+def test_retrieval_pipeline_without_reranker():
+    pipeline = RetrievalPipeline(
+        hybrid_retriever=FakeHybridRetriever(),
+        reranker=None,
+    )
+
+    results = pipeline.retrieve("machine learning", candidate_k=2, top_k=1)
+
+    assert len(results) == 1
+    assert results[0]["document"]["text"] == "Machine learning is a branch of AI"
